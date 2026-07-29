@@ -1,0 +1,62 @@
+import java.util.*;
+
+public class TaxCalculator {
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int choice;
+
+        while (true) {
+            // Displaying the Home Page (Based on Figure 2)
+            System.out.println("--------------------------------------------------");
+            System.out.println("                 TAX CALCULATOR                   ");
+            System.out.println("--------------------------------------------------");
+            System.out.println("[1] Withholding Tax");
+            System.out.println("[2] Payable Tax");
+            System.out.println("[3] Income Tax");
+            System.out.println("[4] Social Security Contribution Levy (SSCL) Tax");
+            System.out.println("[5] Leasing Payment");
+            System.out.println("[6] Exit");
+            System.out.print("\nEnter an option to continue -> ");
+
+            choice = input.nextInt();
+
+            switch (choice) {
+                case 1:
+                    calculateWithholdingTax();
+                    break;
+                case 2:
+                    // calculatePayableTax();
+                    break;
+                case 3:
+                    // calculateIncomeTax();
+                    break;
+                case 4:
+                    // calculateSSCLTax();
+                    break;
+                case 5:
+                    calculateLeasingPayment();
+                    break;
+                case 6:
+                    System.out.println("Exiting... Goodbye!");
+                    System.exit(0);
+                default:
+                    System.out.println("Invalid option. Please try again.");
+            }
+        }
+    }
+
+    // Example of a sub-menu for Withholding Tax
+    public static void calculateWithholdingTax() {
+        System.out.println("\n--- Withholding Tax ---");
+        System.out.println("[1] Rent Tax");
+        System.out.println("[2] Bank Interest Tax");
+        System.out.println("[3] Dividend Tax");
+        // Add logic for calculations here
+    }
+
+    public static void calculateLeasingPayment() {
+        System.out.println("\n--- Leasing Payment ---");
+        // Add logic for Monthly Installment, Search Category, etc.
+    }
+}
