@@ -13,18 +13,7 @@ public class TaxCalculator {
             if (sc.hasNextInt()) {
                 mainOption = sc.nextInt();
 
-                switch (mainOption) {
-                    case 1: handleWithholdingTax(sc); break;
-                    case 2: handlePayableTax(sc); break;
-                    case 3: handleIncomeTax(sc); break;
-                    case 4: handleSSCLTax(sc); break;
-                    case 5: handleLeasingPayment(sc); break;
-                    case 6:
-                        System.out.println("\n\tExiting program... Goodbye!");
-                        break;
-                    default:
-                        System.out.println("\n\tInvalid option. Please try again.");
-                        pause(sc);
+                
                 }
             } else {
                 System.out.println("\n\tInvalid input. Please enter a number.");
