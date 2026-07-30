@@ -38,6 +38,16 @@ public class TaxCalculator {
         System.out.print("\033[H\033[2J");
         System.out.flush();
 
+        System.out.println("			                __  _____   _______ ________");
+        System.out.println("			               |  \\|      \\|       |        \\");
+        System.out.println("			                \\$|  $$$$$$| $$$$$$$\\$$$$$$$$");
+        System.out.println("			               |  | $$   \\$| $$__     |$$");
+        System.out.println("			               | $| $$     | $$  \\    |$$");
+        System.out.println("			               | $| $$   __| $$$$$    |$$");
+        System.out.println("			               | $| $$__/  | $$____   |$$");
+        System.out.println("			               | $$\\$$    $| $$    \\  |$$");
+        System.out.println("			                \\$$ \\$$$$$$ \\$$$$$$$  \\$$");
+        System.out.println();
         
         System.out.println(" _______  _______  _     _    _______  _______  _        _______  _     _  _        _______  _______  _______  _______ ");
         System.out.println("|__   __||  ___  |\\ \\   / /  |  _____||  ___  || |      |  _____|| |   | || |      |  ___  ||__   __||  ___  ||  ___  |");
